@@ -11,8 +11,11 @@
     - label: arXiv
       url: https://arxiv.org/abs/2605.07115
 - authors: '**Chengyu Du**\*, Zirui Li\*, Boyi Guo, Ruoqing Zhu'
-  title: 'Smoothed Dimension Reduction in Spatial Transcriptomics Through Functional Embedding'
-  venue: 'Submitted.'
+  title: 'Spatially Smoothed Dimension Reduction in Spatial Transcriptomics Through Functional Embedding'
+  venue: '*arXiv preprint arXiv:2612.21210*, 2026. Submitted.'
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2612.21210
   note: '\*Equal contribution.'
 - authors: '**Chengyu Du**, Yingtong Peng, Zhengyuan Qu, Chixueyuan Wang'
   title: 'Measuring Dependence With HSIC'

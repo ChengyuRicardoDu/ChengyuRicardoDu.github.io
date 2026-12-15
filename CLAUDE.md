@@ -57,7 +57,7 @@ Jekyll（academicpages 模板）站点，GitHub Pages 直接从 `master` 构建�
   暑期项目不放主页。各条目的措辞在主页上略有改写，CV 措辞没有实质变化时不必改。
 - Selected GitHub Projects、Skills 里的 “Methods and Tools” 只在主页上有。
 
-上次同步：2026-11-16。
+上次同步：2026-12-15。
 
 ## 验证与发布
 
