@@ -27,7 +27,8 @@ Jekyll（academicpages 模板）站点，GitHub Pages 直接从 `master` 构建�
 | Service | `_data/profile/service.yml` |
 | Skills | `_data/profile/skills.yml` |
 
-侧边栏（头像、简介、邮箱、社交链接）和 SEO 描述在 `_config.yml`。
+侧边栏（头像、简介、邮箱、社交链接）和 SEO 描述在 `_config.yml`。中文名“杜成瑜”出现在
+自我介绍首句和 `_config.yml` 的 `social.alternate_name`（结构化数据），用于中文搜索。
 
 ## 更新规则
 

@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. candidate in Biostatistics at the University of Massachusetts Amherst, advised by Dr. Zhengqing Ouyang in the [Ouyang Lab](https://people.umass.edu/ouyanglab/). My research sits at the intersection of statistics, machine learning, and computational biology. I develop statistical and computational methods for structured, high-dimensional biological data, including spatial transcriptomics, 3D genome organization from Hi-C data, and RNA structure ensembles.
+I am Chengyu Du (杜成瑜), a Ph.D. candidate in Biostatistics at the University of Massachusetts Amherst, advised by Dr. Zhengqing Ouyang in the [Ouyang Lab](https://people.umass.edu/ouyanglab/). My research sits at the intersection of statistics, machine learning, and computational biology. I develop statistical and computational methods for structured, high-dimensional biological data, including spatial transcriptomics, 3D genome organization from Hi-C data, and RNA structure ensembles.
 
 Methodologically, I am interested in kernel methods, representation learning, high-dimensional inference, scan statistics, and optimization-based approaches for recovering biological structure from sparse and noisy measurements. Previously, I completed an M.S. in Statistics at the University of Illinois Urbana-Champaign, where I worked with Prof. [Ruoqing Zhu](https://sites.google.com/site/teazrq/) on statistical learning for high-dimensional biology, and a B.S. in Mathematics and Applied Mathematics at Beijing Normal University.
 
